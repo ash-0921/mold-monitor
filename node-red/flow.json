@@ -1,0 +1,519 @@
+[
+    {
+        "id": "850fa5a6ed3c975e",
+        "type": "tab",
+        "label": "流程1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ecb5ab64e8598eae",
+        "type": "tab",
+        "label": "ESP32 宿舍防潮監控",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "8fd479e872444749",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "140.134.53.58",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "D1546836/test",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "3cc6adda9c9543ff",
+        "type": "mqtt-broker",
+        "name": "MQTT_Test",
+        "broker": "140.134.53.58",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "D1546836/test",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker_clearsky",
+        "type": "mqtt-broker",
+        "name": "ClearSky MQTT",
+        "broker": "mqtt.clearsky.idv.tw",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui_tab_dorm",
+        "type": "ui_tab",
+        "name": "ESP32 溫濕度監控",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ui_group_monitor",
+        "type": "ui_group",
+        "name": "環境數據監測",
+        "tab": "ui_tab_dorm",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_control",
+        "type": "ui_group",
+        "name": "蜂鳴器遠端控制",
+        "tab": "ui_tab_dorm",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "40e5f63ba84711ee",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "01ccebe8abad5c44",
+        "type": "mqtt in",
+        "z": "850fa5a6ed3c975e",
+        "name": "",
+        "topic": "D1546836/test",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "3cc6adda9c9543ff",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 320,
+        "y": 740,
+        "wires": [
+            [
+                "23161b8148cab40c"
+            ]
+        ]
+    },
+    {
+        "id": "23161b8148cab40c",
+        "type": "debug",
+        "z": "850fa5a6ed3c975e",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "771bcd3064ccb835",
+        "type": "mqtt in",
+        "z": "ecb5ab64e8598eae",
+        "name": "接收溫濕度",
+        "topic": "D1546836/aita/esp32/mold/dht",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_clearsky",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 160,
+        "wires": [
+            [
+                "199dbad55c8be140",
+                "bfb7f36dba58e8a1"
+            ]
+        ]
+    },
+    {
+        "id": "199dbad55c8be140",
+        "type": "function",
+        "z": "ecb5ab64e8598eae",
+        "name": "解析溫濕度與警報",
+        "func": "var msgTemp = { payload: msg.payload.t };\nvar msgHum = { payload: msg.payload.h };\n\nvar alarmText = msg.payload.alarm ? \"⚠️ 警告：濕度過高 (>70%)\" : \"✅ 狀態：正常\";\nvar alarmColor = msg.payload.alarm ? \"#ff4d4d\" : \"#28a745\";\n\nvar msgAlarm = { \n    payload: alarmText,\n    color: alarmColor\n};\n\nreturn [msgTemp, msgHum, msgAlarm];",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 160,
+        "wires": [
+            [
+                "b9d3ef4af3c08fac"
+            ],
+            [
+                "c7a5b486375a977f"
+            ],
+            [
+                "2e3b4fccf8a80e20"
+            ]
+        ]
+    },
+    {
+        "id": "b9d3ef4af3c08fac",
+        "type": "ui_gauge",
+        "z": "ecb5ab64e8598eae",
+        "name": "溫度錶",
+        "group": "ui_group_monitor",
+        "order": 1,
+        "width": 3,
+        "height": 3,
+        "gtype": "gage",
+        "title": "目前溫度",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "25",
+        "seg2": "32",
+        "diff": false,
+        "className": "",
+        "x": 580,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "c7a5b486375a977f",
+        "type": "ui_gauge",
+        "z": "ecb5ab64e8598eae",
+        "name": "濕度錶",
+        "group": "ui_group_monitor",
+        "order": 2,
+        "width": 3,
+        "height": 3,
+        "gtype": "gage",
+        "title": "目前濕度",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "60",
+        "seg2": "70",
+        "diff": false,
+        "className": "",
+        "x": 580,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "2e3b4fccf8a80e20",
+        "type": "ui_text",
+        "z": "ecb5ab64e8598eae",
+        "group": "ui_group_monitor",
+        "order": 3,
+        "width": 6,
+        "height": 1,
+        "name": "濕度狀態顯示",
+        "label": "環境評估：",
+        "format": "<font color={{msg.color}}><b>{{msg.payload}}</b></font>",
+        "layout": "row-spread",
+        "className": "",
+        "x": 600,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "8f7635fb43bd083c",
+        "type": "ui_button",
+        "z": "ecb5ab64e8598eae",
+        "name": "強制開啟蜂鳴器",
+        "group": "ui_group_control",
+        "order": 1,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "強制響鈴",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#d9534f",
+        "className": "",
+        "icon": "volume_up",
+        "payload": "buzzer_on",
+        "payloadType": "str",
+        "topic": "D1546836-nr/aita/esp32/mold/cmd",
+        "topicType": "str",
+        "x": 160,
+        "y": 320,
+        "wires": [
+            [
+                "92c7e78bac1bfb42"
+            ]
+        ]
+    },
+    {
+        "id": "cf00bd0f477ad648",
+        "type": "ui_button",
+        "z": "ecb5ab64e8598eae",
+        "name": "強制關閉蜂鳴器",
+        "group": "ui_group_control",
+        "order": 2,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "靜音關閉",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#5bc0de",
+        "className": "",
+        "icon": "volume_off",
+        "payload": "buzzer_off",
+        "payloadType": "str",
+        "topic": "D1546836-nr/aita/esp32/mold/cmd",
+        "topicType": "str",
+        "x": 160,
+        "y": 380,
+        "wires": [
+            [
+                "92c7e78bac1bfb42"
+            ]
+        ]
+    },
+    {
+        "id": "26fa8a511c445de1",
+        "type": "ui_button",
+        "z": "ecb5ab64e8598eae",
+        "name": "自動警報模式",
+        "group": "ui_group_control",
+        "order": 3,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "自動偵測",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#5cb85c",
+        "className": "",
+        "icon": "autorenew",
+        "payload": "auto",
+        "payloadType": "str",
+        "topic": "D1546836-nr/aita/esp32/mold/cmd",
+        "topicType": "str",
+        "x": 150,
+        "y": 440,
+        "wires": [
+            [
+                "92c7e78bac1bfb42"
+            ]
+        ]
+    },
+    {
+        "id": "92c7e78bac1bfb42",
+        "type": "mqtt out",
+        "z": "ecb5ab64e8598eae",
+        "name": "發送控制指令",
+        "topic": "D1546836-nr/aita/esp32/mold/cmd",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_clearsky",
+        "x": 420,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "bfb7f36dba58e8a1",
+        "type": "debug",
+        "z": "ecb5ab64e8598eae",
+        "name": "原始資料除錯",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 340,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "537012c773ea4fb1",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
