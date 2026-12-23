@@ -1,0 +1,6 @@
+[project]
+name = "mold-monitor"
+version = "0.1.0"
+description = "宿舍防霉濕度警報系統：電腦端記錄與統計"
+requires-python = ">=3.10"
+dependencies = ["paho-mqtt>=2.0"]
