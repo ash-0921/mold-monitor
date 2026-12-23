@@ -75,7 +75,7 @@ def run_mqtt(count: int, limit: int, history: dict) -> None:
 
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=CLIENT_ID)
     client.username_pw_set(input("MQTT 帳號：").strip(),
-                           getpass.getpass("MQTT 密碼："))
+                           input("MQTT 密碼："))
     client.on_connect = on_connect
     client.on_message = on_message
     try:
